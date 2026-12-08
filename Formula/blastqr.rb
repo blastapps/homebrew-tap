@@ -1,28 +1,28 @@
 class Blastqr < Formula
   desc "Send files to the blastQR app as QR codes shown in the terminal"
   homepage "https://codeberg.org/blast/blastqr"
-  version "3.3.3"
+  version "3.3.4"
   license "AGPL-3.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/blastapps/blastqr/releases/download/v3.3.3/blastqr-cli-v3.3.3-aarch64-apple-darwin.tar.gz"
-      sha256 "a8c7f638eb8a8ea30fc8adcc7d466ba5943dc24be086c593f81fc8409e7ac8dd"
+      url "https://github.com/blastapps/blastqr/releases/download/v3.3.4/blastqr-cli-v3.3.4-aarch64-apple-darwin.tar.gz"
+      sha256 "988ff65f2ff02a3992ea0a7b79768847ebbbf2c878082f2791bcdc8ac0771505"
     end
     on_intel do
-      url "https://github.com/blastapps/blastqr/releases/download/v3.3.3/blastqr-cli-v3.3.3-x86_64-apple-darwin.tar.gz"
-      sha256 "3ca18c5bc149911236fd2b5bf5690f63d05902e0d844d873b103f19270da932c"
+      url "https://github.com/blastapps/blastqr/releases/download/v3.3.4/blastqr-cli-v3.3.4-x86_64-apple-darwin.tar.gz"
+      sha256 "e9d44a797489d75262b1b795df33dd06ec56f1f296d8a816bca19e03767f2f25"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/blastapps/blastqr/releases/download/v3.3.3/blastqr-cli-v3.3.3-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "0ae99a00bfbfe921074a5f07e5670d1b8b63a93cc551cc6ebd06650651da0a4e"
+      url "https://github.com/blastapps/blastqr/releases/download/v3.3.4/blastqr-cli-v3.3.4-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "1db683fc8b7dac60f7e3a30d628863087c7d40f6aff3e78a27f45e29fb17d854"
     end
     on_intel do
-      url "https://github.com/blastapps/blastqr/releases/download/v3.3.3/blastqr-cli-v3.3.3-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "d81ffab63cb238fe2e49ee78426c033178390a0d9c20ff37261aad70e4c1708c"
+      url "https://github.com/blastapps/blastqr/releases/download/v3.3.4/blastqr-cli-v3.3.4-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "7a9868c04a424c9b71cfd5735ab95f7905e1a1f40a1cbed92e9195821cd8bc12"
     end
   end
 
